@@ -12,7 +12,7 @@
     "collection_banner": {
       "type": "collection-banner",
       "settings": {
-        "title": "14 Years of Bridal Dreams Fulfilled",
+        "title": "15 Years of Bridal Dreams Fulfilled",
         "title_size": "h3",
         "collection": "",
         "button_text": "Explore Collection",
@@ -68,7 +68,7 @@
       "type": "collection-banner",
       "name": "Collection Banner",
       "settings": {
-        "title": "Luminara Sarees 2025",
+        "title": "Luminara Sarees 2027",
         "title_size": "h5",
         "collection": "luminara-sarees-2026",
         "button_text": "Explore Collection",
@@ -81,7 +81,7 @@
       "type": "collection-banner",
       "name": "Collection Banner",
       "settings": {
-        "title": "Celestial Gowns 2025",
+        "title": "Celestial Gowns 2027",
         "title_size": "h5",
         "collection": "celestial-gowns-2026",
         "button_text": "Explore Collection",
@@ -105,7 +105,7 @@
       "settings": {
         "title": "Cosmic Bloom 2025",
         "title_size": "h5",
-        "collection": "cosmic-bloom-2026",
+        "collection": "bridal-sarees-2027",
         "button_text": "Explore Collection",
         "background_type": "image",
         "background_image": "shopify://shop_images/IMG_2539.png",
@@ -117,18 +117,18 @@
       "type": "collection-carousel",
       "name": "Collection Carousel",
       "settings": {
-        "title": "Signature Bridal Sarees 2025",
+        "title": "Chandelier - the perfect glow",
         "title_size": "h5",
-        "collection": "bridal-sarees-2027"
+        "collection": "the-chandelier-collection-the-perfect-glow"
       }
     },
     "collection_carousel_Qk88kd": {
       "type": "collection-carousel",
       "name": "Collection Carousel",
       "settings": {
-        "title": "Signature Bridal Gowns 2025",
+        "title": "English Bridal Dresses",
         "title_size": "h5",
-        "collection": "bridal-gowns-2026"
+        "collection": "celestial-gowns-2026"
       }
     },
     "store_location": {
